@@ -150,10 +150,7 @@ Built independently from concept to production, managing the entire product life
 | **MyKAU** | King Abdulaziz University mobile application. |
 | **Bandora** | Productivity and time management application. |
 | **Tasbeh** | Digital daily remembrance application. |
-| **DINE IN** | Restaurant reservation and management platform. |
-| **Modrek** | Interactive classroom response system. |
-| **Jalees** | Digital quotes and content application. |
-| **Clen** | Multi-tenant car wash management platform. |
+| **DINE IN** | Restaurant reservation and management platform.
 
 <div align="center">
 
